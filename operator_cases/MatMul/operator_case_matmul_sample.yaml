@@ -1,0 +1,17 @@
+case_id: cann900.opcase.MatMul.fp16.static.001
+operator_id: cann900.op.MatMul
+cann_version: 9.0.0
+name: MatMul_fp16_static_001
+input_shape:
+  - [1, 64, 128]
+  - [1, 128, 256]
+input_dtype:
+  - float16
+input_format:
+  - ND
+priority: P0
+purpose: validate MatMul fp16 static shape correctness and precision
+precision:
+  rtol: 0.001
+  atol: 0.001
+enabled: true
