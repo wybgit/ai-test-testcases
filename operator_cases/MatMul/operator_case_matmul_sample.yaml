@@ -1,7 +1,6 @@
-case_id: cann900.opcase.MatMul.fp16.static.001
+name: MatMul_fp16_static_001
 operator_id: cann900.op.MatMul
 cann_version: 9.0.0
-name: MatMul_fp16_static_001
 input_shape:
   - [1, 64, 128]
   - [1, 128, 256]

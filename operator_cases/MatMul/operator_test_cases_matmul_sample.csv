@@ -1,3 +1,3 @@
-case_id,operator_id,cann_version,name,input_shape,input_dtype,input_format,attributes,priority,purpose,rtol,atol,enabled,tags
-cann900.opcase.MatMul.fp16.static.001,cann900.op.MatMul,9.0.0,MatMul_fp16_static_001,"[[1,64,128],[1,128,256]]",float16,ND,"transpose_a=false;transpose_b=false",P0,"validate MatMul fp16 static shape correctness and precision",0.001,0.001,true,"functional;precision;static-shape"
-cann900.opcase.MatMul.bf16.dynamic.001,cann900.op.MatMul,9.0.0,MatMul_bf16_dynamic_001,"[[-1,128],[-1,256]]",bfloat16,FRACTAL_NZ,"transpose_a=false;transpose_b=false",P1,"validate MatMul bfloat16 dynamic shape execution path",0.002,0.002,true,"dynamic-shape;precision"
+name,operator_id,cann_version,input_shape,input_dtype,input_format,attributes,priority,purpose,rtol,atol,enabled,tags
+MatMul_fp16_static_001,cann900.op.MatMul,9.0.0,"[[1,64,128],[1,128,256]]",float16,ND,"transpose_a=false;transpose_b=false",P0,"validate MatMul fp16 static shape correctness and precision",0.001,0.001,true,"functional;precision;static-shape"
+MatMul_bf16_dynamic_001,cann900.op.MatMul,9.0.0,"[[-1,128],[-1,256]]",bfloat16,FRACTAL_NZ,"transpose_a=false;transpose_b=false",P1,"validate MatMul bfloat16 dynamic shape execution path",0.002,0.002,true,"dynamic-shape;precision"
